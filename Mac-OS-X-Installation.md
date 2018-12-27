@@ -8,6 +8,10 @@ dos2unix Makefile.am
 glibtoolize && aclocal && autoconf && automake --add-missing
 ./configure --with-jvm=$(/usr/libexec/java_home ) && make && make install
 cd ../
+ln -s /usr/local/include/libunix-dbus-java/unix-java.h unix-java.h
+ln -s /usr/local/lib/libunix_dbus_java.dylib libunix-java.dylib
+
+
 brew install dbus pygobject3
 brew services start dbus
 
