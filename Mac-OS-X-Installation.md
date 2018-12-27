@@ -17,4 +17,7 @@ brew services start dbus
 
 brew install glib
 pip3 install -r requirements.txt
+
+# Run this before signal-curses
+export DBUS_SESSION_BUS_ADDRESS="unix:path=$(launchctl getenv DBUS_LAUNCHD_SESSION_BUS_SOCKET)"
 ```
